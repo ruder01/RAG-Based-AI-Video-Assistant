@@ -1,0 +1,677 @@
+{
+  "chunks": [
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 0.0,
+      "end": 2.32,
+      "text": " Welcome back aliens. My name is Naveen Reddy."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 2.32,
+      "end": 6.08,
+      "text": " And finally we are starting with a series on Python or Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 6.08,
+      "end": 7.5200000000000005,
+      "text": " It doesn't matter how you pronounce it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 7.5200000000000005,
+      "end": 11.44,
+      "text": " What matters is it is one of the fastest growing language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 11.44,
+      "end": 12.48,
+      "text": " In what terms?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 12.48,
+      "end": 15.040000000000001,
+      "text": " In terms of number of developers who are using it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 15.040000000000001,
+      "end": 17.28,
+      "text": " In terms of the number of libraries we have."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 17.28,
+      "end": 19.52,
+      "text": " In terms of number of companies who are using it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 19.52,
+      "end": 22.56,
+      "text": " And in terms of the areas you can implement it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 22.56,
+      "end": 23.84,
+      "text": " You talk about machine learning."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 23.84,
+      "end": 27.04,
+      "text": " You talk about GUI, software development, web development."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 27.04,
+      "end": 29.04,
+      "text": " You can use it everywhere."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 29.04,
+      "end": 33.28,
+      "text": " And that's why it is also called as a general purpose language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 33.28,
+      "end": 35.76,
+      "text": " So in this video we will talk about what is Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 35.76,
+      "end": 38.64,
+      "text": " And why it is so useful and why you should learn it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 38.64,
+      "end": 40.0,
+      "text": " So what is Python?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 40.0,
+      "end": 42.8,
+      "text": " As I mentioned Python is a programming language of course."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 42.8,
+      "end": 47.92,
+      "text": " But it is also an interpreted, object-oriented and high-level language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 47.92,
+      "end": 50.239999999999995,
+      "text": " Now does it mean you cannot do procedures here?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 50.239999999999995,
+      "end": 50.96,
+      "text": " You can."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 50.96,
+      "end": 54.56,
+      "text": " It also supports procedure-oriented programming as well as object-oriented."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 54.56,
+      "end": 56.32,
+      "text": " It depends upon your purpose, right?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 56.32,
+      "end": 57.84,
+      "text": " You can use it the way you want."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 57.84,
+      "end": 59.68000000000001,
+      "text": " But why Python is so famous?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 59.68000000000001,
+      "end": 63.6,
+      "text": " We have C, C++, Java, JavaScript and still Python is famous?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 64.32000000000001,
+      "end": 67.12,
+      "text": " Now some people say that Python is a new language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 67.12,
+      "end": 68.56,
+      "text": " And not exactly."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 68.56,
+      "end": 74.16,
+      "text": " Java came into picture in 1995 and Python came in 1989."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 74.16,
+      "end": 76.32000000000001,
+      "text": " So it's way before Java, right?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 76.32000000000001,
+      "end": 79.04,
+      "text": " Now so when Java came into picture the enterprise market,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 79.04,
+      "end": 80.88,
+      "text": " you know, everyone started using Java."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 80.88,
+      "end": 82.88,
+      "text": " But then Python was there, you know."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 82.88,
+      "end": 85.04,
+      "text": " It was there for other people to use."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 85.52000000000001,
+      "end": 89.52000000000001,
+      "text": " Let's say if you want to learn a language for the first time, Python was there."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 89.52000000000001,
+      "end": 92.56,
+      "text": " But now since the advancement of machine learning, AI,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 93.12,
+      "end": 96.16000000000001,
+      "text": " this is a field where we have research scientists,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 96.16000000000001,
+      "end": 99.2,
+      "text": " they don't want to spend much time on learning programming language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 99.2,
+      "end": 102.72,
+      "text": " So what they do, they went for the easiest language available."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 102.72,
+      "end": 105.52000000000001,
+      "text": " And the easiest language available in the market is Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 105.52000000000001,
+      "end": 107.76,
+      "text": " And yes, Python is damn easy."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 107.76,
+      "end": 110.64000000000001,
+      "text": " It is much simpler than C, C++ and Java."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 110.64000000000001,
+      "end": 114.56,
+      "text": " That's why most of the colleges and schools, they are teaching Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 115.04,
+      "end": 117.52000000000001,
+      "text": " You might be thinking which company uses Python?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 117.52000000000001,
+      "end": 120.56,
+      "text": " Now let's list those small, small companies who uses Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 120.56,
+      "end": 123.04,
+      "text": " We have Google, we have YouTube, we have Dropbox."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 123.04,
+      "end": 127.12,
+      "text": " So we can see we have all these companies who are using Python"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 127.12,
+      "end": 130.0,
+      "text": " as a main language or as a support language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 130.0,
+      "end": 132.88,
+      "text": " Example, let's say Google has so many features."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 132.88,
+      "end": 136.08,
+      "text": " Some of those features is coded in Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 136.08,
+      "end": 139.68,
+      "text": " Now in the same way, we have this one of the big websites called as Reddit."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 139.68,
+      "end": 142.56,
+      "text": " Reddit is today written in Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 142.56,
+      "end": 144.56,
+      "text": " Now let's focus on this name Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 144.56,
+      "end": 147.6,
+      "text": " In fact, when you talk about C, C++, Java,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 147.6,
+      "end": 149.68,
+      "text": " these names, they have some story, right?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 149.68,
+      "end": 150.72,
+      "text": " What about Python?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 150.72,
+      "end": 153.28,
+      "text": " It's just because this language looks like a snake?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 153.28,
+      "end": 154.24,
+      "text": " Not exactly."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 154.24,
+      "end": 158.32,
+      "text": " The author of Python, he's a big fan of a British comedy movie"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 158.32,
+      "end": 161.44,
+      "text": " called as Monty Python's Flying Circus."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 161.44,
+      "end": 164.32,
+      "text": " And that's why he went with a name called as Python initially."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 164.32,
+      "end": 166.64000000000001,
+      "text": " And then when everyone wanted, everyone liked it,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 166.64000000000001,
+      "end": 168.24,
+      "text": " he went for the same name."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 168.24,
+      "end": 169.44,
+      "text": " Now can we learn Python?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 169.44,
+      "end": 170.56,
+      "text": " And the answer is yes."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 170.56,
+      "end": 172.48000000000002,
+      "text": " It is one of the easiest language to learn."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 172.48,
+      "end": 174.88,
+      "text": " And even if you are from a non-technical background,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 174.88,
+      "end": 178.0,
+      "text": " you have not written any code, you can start with Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 178.0,
+      "end": 181.6,
+      "text": " What if I say Python came into picture just to help those people"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 181.6,
+      "end": 183.28,
+      "text": " who don't know how to write a code?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 183.28,
+      "end": 185.2,
+      "text": " In fact, children can learn Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 185.2,
+      "end": 186.56,
+      "text": " It's that easy."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 186.56,
+      "end": 188.23999999999998,
+      "text": " Now Python has multiple versions."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 188.23999999999998,
+      "end": 191.51999999999998,
+      "text": " We have 1.x, we have 2.x, and we have 3.x."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 191.51999999999998,
+      "end": 194.0,
+      "text": " And of course, we should be learning 3.x, right?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 194.0,
+      "end": 196.64,
+      "text": " That means 2.x is not in the market."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 196.64,
+      "end": 198.07999999999998,
+      "text": " And the answer is no."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 198.07999999999998,
+      "end": 200.88,
+      "text": " The 2.x is still in the market."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 200.88,
+      "end": 205.51999999999998,
+      "text": " Because when 3.x came into picture, it was very different from 2.x."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 205.51999999999998,
+      "end": 207.2,
+      "text": " Normally what happens in programming language,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 207.84,
+      "end": 212.32,
+      "text": " when Java 8 came into picture, it was backward compatible with Java 1.7."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 212.32,
+      "end": 216.72,
+      "text": " When Java 1.7 came into picture, it was backward compatible with 1.6."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 216.72,
+      "end": 218.24,
+      "text": " But that's not the case with Python."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 218.88,
+      "end": 222.16,
+      "text": " The two different versions has two different ways of working."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 222.16,
+      "end": 225.51999999999998,
+      "text": " And that's why we have 2.x still running in the market."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 225.51999999999998,
+      "end": 228.32,
+      "text": " And it does have a support till 2020."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 228.32,
+      "end": 229.51999999999998,
+      "text": " So which one you should learn?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 229.51999999999998,
+      "end": 230.8,
+      "text": " Of course, 3.x, right?"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 230.8,
+      "end": 234.88000000000002,
+      "text": " Because it is new and there will be a lot of features which you can work on."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 234.88000000000002,
+      "end": 236.64000000000001,
+      "text": " So that's the introduction from this video."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 236.64000000000001,
+      "end": 239.20000000000002,
+      "text": " In the next video, we'll talk about how to install Python,"
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 239.20000000000002,
+      "end": 241.44,
+      "text": " how to work with different stuff."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 241.44,
+      "end": 244.32000000000002,
+      "text": " And in the entire series, you will enjoy this language."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 244.32000000000002,
+      "end": 246.24,
+      "text": " So I hope you will be watching this series."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 246.24,
+      "end": 249.60000000000002,
+      "text": " Let me know in the comment section and do click the like button if you're enjoying it."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 249.60000000000002,
+      "end": 251.04000000000002,
+      "text": " Thanks for watching everyone."
+    },
+    {
+      "number": "1",
+      "title": "#1 Python Tutorial for Beginners \uff5c Introduction to Python [hEgO047GxaQ].mp3",
+      "start": 251.04000000000002,
+      "end": 251.92000000000002,
+      "text": " Bye-bye."
+    }
+  ],
+  "text": " Welcome back aliens. My name is Naveen Reddy. And finally we are starting with a series on Python or Python. It doesn't matter how you pronounce it. What matters is it is one of the fastest growing language. In what terms? In terms of number of developers who are using it. In terms of the number of libraries we have. In terms of number of companies who are using it. And in terms of the areas you can implement it. You talk about machine learning. You talk about GUI, software development, web development. You can use it everywhere. And that's why it is also called as a general purpose language. So in this video we will talk about what is Python. And why it is so useful and why you should learn it. So what is Python? As I mentioned Python is a programming language of course. But it is also an interpreted, object-oriented and high-level language. Now does it mean you cannot do procedures here? You can. It also supports procedure-oriented programming as well as object-oriented. It depends upon your purpose, right? You can use it the way you want. But why Python is so famous? We have C, C++, Java, JavaScript and still Python is famous? Now some people say that Python is a new language. And not exactly. Java came into picture in 1995 and Python came in 1989. So it's way before Java, right? Now so when Java came into picture the enterprise market, you know, everyone started using Java. But then Python was there, you know. It was there for other people to use. Let's say if you want to learn a language for the first time, Python was there. But now since the advancement of machine learning, AI, this is a field where we have research scientists, they don't want to spend much time on learning programming language. So what they do, they went for the easiest language available. And the easiest language available in the market is Python. And yes, Python is damn easy. It is much simpler than C, C++ and Java. That's why most of the colleges and schools, they are teaching Python. You might be thinking which company uses Python? Now let's list those small, small companies who uses Python. We have Google, we have YouTube, we have Dropbox. So we can see we have all these companies who are using Python as a main language or as a support language. Example, let's say Google has so many features. Some of those features is coded in Python. Now in the same way, we have this one of the big websites called as Reddit. Reddit is today written in Python. Now let's focus on this name Python. In fact, when you talk about C, C++, Java, these names, they have some story, right? What about Python? It's just because this language looks like a snake? Not exactly. The author of Python, he's a big fan of a British comedy movie called as Monty Python's Flying Circus. And that's why he went with a name called as Python initially. And then when everyone wanted, everyone liked it, he went for the same name. Now can we learn Python? And the answer is yes. It is one of the easiest language to learn. And even if you are from a non-technical background, you have not written any code, you can start with Python. What if I say Python came into picture just to help those people who don't know how to write a code? In fact, children can learn Python. It's that easy. Now Python has multiple versions. We have 1.x, we have 2.x, and we have 3.x. And of course, we should be learning 3.x, right? That means 2.x is not in the market. And the answer is no. The 2.x is still in the market. Because when 3.x came into picture, it was very different from 2.x. Normally what happens in programming language, when Java 8 came into picture, it was backward compatible with Java 1.7. When Java 1.7 came into picture, it was backward compatible with 1.6. But that's not the case with Python. The two different versions has two different ways of working. And that's why we have 2.x still running in the market. And it does have a support till 2020. So which one you should learn? Of course, 3.x, right? Because it is new and there will be a lot of features which you can work on. So that's the introduction from this video. In the next video, we'll talk about how to install Python, how to work with different stuff. And in the entire series, you will enjoy this language. So I hope you will be watching this series. Let me know in the comment section and do click the like button if you're enjoying it. Thanks for watching everyone. Bye-bye."
+}

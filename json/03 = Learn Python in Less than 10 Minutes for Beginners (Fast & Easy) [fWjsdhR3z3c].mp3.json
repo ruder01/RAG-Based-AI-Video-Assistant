@@ -1,0 +1,1349 @@
+{
+  "chunks": [
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 0.0,
+      "end": 6.2,
+      "text": " What is up guys, in this video I'm going to be showing you how you can get started with Python in less than 10 minutes."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 6.2,
+      "end": 12.0,
+      "text": " And I'm going to be using Python 3.8 for this along with PyCharm as my code editor."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 12.0,
+      "end": 15.4,
+      "text": " You can just search these on Google and they will pop up immediately."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 15.4,
+      "end": 17.400000000000002,
+      "text": " They are free and open source."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 17.400000000000002,
+      "end": 19.8,
+      "text": " So definitely do check those out."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 19.8,
+      "end": 23.7,
+      "text": " Otherwise, let's get started immediately with the first thing you should know in Python."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 23.7,
+      "end": 26.6,
+      "text": " And that is how to assign values to variables."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 26.6,
+      "end": 30.6,
+      "text": " So to create a variable, all you have to do is decide on a name such as item."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 30.6,
+      "end": 33.1,
+      "text": " And then you can just assign it a value."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 33.1,
+      "end": 38.900000000000006,
+      "text": " This is a string and a string is just any form of text for the program to read."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 38.900000000000006,
+      "end": 43.8,
+      "text": " And you also need to keep in mind that Python is a case-sensitive language,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 43.8,
+      "end": 50.1,
+      "text": " which means item with a small i and item with a big I are going to mean absolutely different things."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 50.1,
+      "end": 56.800000000000004,
+      "text": " And also a naming convention in Python is to add an underscore every time you have more than one word."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 56.800000000000004,
+      "end": 61.400000000000006,
+      "text": " So if we say item name, you want to add this underscore over here."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 61.400000000000006,
+      "end": 63.2,
+      "text": " And we can just say orange."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 63.2,
+      "end": 66.7,
+      "text": " So now we have a few strings assigned to three different variables."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 66.7,
+      "end": 74.0,
+      "text": " Let's go ahead and print first the difference between item and item just to show you that there is a difference."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 74.0,
+      "end": 75.6,
+      "text": " So we'll go ahead and click on run."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 75.6,
+      "end": 79.1,
+      "text": " And you'll notice it will say banana and apple."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 79.6,
+      "end": 83.8,
+      "text": " Now let's go ahead and print another string which this time is going to be hello."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 83.8,
+      "end": 88.0,
+      "text": " And we're going to add a plus and the item name."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 88.0,
+      "end": 90.19999999999999,
+      "text": " So as you can see, we can actually combine text."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 90.19999999999999,
+      "end": 93.1,
+      "text": " And when we print that, it's going to say hello orange."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 93.1,
+      "end": 94.89999999999999,
+      "text": " Next we have data types."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 94.89999999999999,
+      "end": 98.19999999999999,
+      "text": " So the first one is the integer which is just any number."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 98.19999999999999,
+      "end": 100.6,
+      "text": " And you're going to notice it being written in blue."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 100.6,
+      "end": 106.3,
+      "text": " Then we have strings which as I showed you earlier is just any text inside quotation marks."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 106.3,
+      "end": 110.39999999999999,
+      "text": " Then we have booleans which is just a simple true or false."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 110.39999999999999,
+      "end": 114.3,
+      "text": " So as you can see, we can just type in false here or true here."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 114.3,
+      "end": 115.6,
+      "text": " And that's all that it is."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 115.6,
+      "end": 117.2,
+      "text": " It just says true or false."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 117.2,
+      "end": 126.8,
+      "text": " And the final one you should know for getting started is list which all you have to do is create a pair of angle brackets and insert the values you want inside here."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 126.8,
+      "end": 130.3,
+      "text": " And it can be a mixture between numbers, booleans and so on."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 130.3,
+      "end": 134.6,
+      "text": " But for this example, we'll just keep it simple and write a few strings."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 134.7,
+      "end": 141.4,
+      "text": " Then if we go ahead and print these, you're going to notice that we will get 2021 text false and the list."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 141.4,
+      "end": 145.6,
+      "text": " But let's move on to an example that we want to print these values combined."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 145.6,
+      "end": 151.0,
+      "text": " So let's say name is Mario, the string number is going to equal 22."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 151.0,
+      "end": 159.1,
+      "text": " So you're going to notice 2021 is a blue number and this one is green because this is considered text while this is considered an integer."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 159.1,
+      "end": 164.1,
+      "text": " So what we need to do is actually convert them into the correct types before combining them."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 164.1,
+      "end": 170.1,
+      "text": " So to do that, we can just go ahead and type in print name plus the string value of integer."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 170.1,
+      "end": 174.6,
+      "text": " So it's going to convert the integer to a string so that we can combine these two texts together."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 174.6,
+      "end": 180.6,
+      "text": " If we remove that and only write integer, you're going to notice we are going to get an exception that says we cannot do that."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 180.6,
+      "end": 183.1,
+      "text": " And the same thing goes for the string number."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 183.1,
+      "end": 186.1,
+      "text": " Pretend we want to add the value of 10 to the string number."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 186.1,
+      "end": 188.6,
+      "text": " The editor will be nice enough to tell you you shouldn't do that."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 189.1,
+      "end": 197.1,
+      "text": " And we should just put some parentheses there and type in int ahead of that so we can convert it to an integer and add it easily."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 197.1,
+      "end": 198.6,
+      "text": " Next, let's move on to math."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 198.6,
+      "end": 200.1,
+      "text": " So we will create two variables."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 200.1,
+      "end": 203.1,
+      "text": " One will be 10 and one will be 5."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 203.1,
+      "end": 206.1,
+      "text": " And to do math in Python, it's very self-explanatory."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 206.1,
+      "end": 209.1,
+      "text": " As you can see, to do addition, you just need to add a plus symbol."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 209.1,
+      "end": 211.6,
+      "text": " For the difference, you just add a minus symbol."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 211.6,
+      "end": 214.1,
+      "text": " To multiply, you add an asterisk."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 214.1,
+      "end": 216.1,
+      "text": " To divide, you add a slash."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 216.1,
+      "end": 219.6,
+      "text": " And if you want the exponential power, just add two asterisks."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 219.6,
+      "end": 224.1,
+      "text": " And you'll notice that if we print all of these, you're going to get a very quick calculator."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 224.1,
+      "end": 226.1,
+      "text": " So of course, 10 plus 5 is 15."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 226.1,
+      "end": 228.1,
+      "text": " a minus b is going to be 5."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 228.1,
+      "end": 229.1,
+      "text": " And so on."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 229.1,
+      "end": 232.6,
+      "text": " You'll get the values that correspond to those operators."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 232.6,
+      "end": 237.1,
+      "text": " Okay, next, let's go ahead and create a logic statement."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 237.1,
+      "end": 240.1,
+      "text": " So we're going to use these two values."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 240.1,
+      "end": 243.1,
+      "text": " So is happy is false, age is 28."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 243.1,
+      "end": 247.6,
+      "text": " Let's pretend we want something to happen if the age is more than 21."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 247.6,
+      "end": 250.6,
+      "text": " We'll say print, you are old."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 250.6,
+      "end": 253.6,
+      "text": " And if they are not old, we can also type in,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 253.6,
+      "end": 256.6,
+      "text": " elif, the age is equal to 18."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 256.6,
+      "end": 259.6,
+      "text": " We will tell them, you are getting old."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 259.6,
+      "end": 264.6,
+      "text": " And if it's neither of those, we can go ahead and say, you are still young."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 264.6,
+      "end": 267.1,
+      "text": " And the same thing goes with the is happy statement."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 267.1,
+      "end": 272.6,
+      "text": " So if we type in, if the person is happy, we can write, you are happy."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 272.6,
+      "end": 274.6,
+      "text": " Else, they are probably not happy."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 274.6,
+      "end": 277.6,
+      "text": " So we will just write, you are not happy."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 277.6,
+      "end": 280.1,
+      "text": " And when we play it, it's going to say they are not happy,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 280.1,
+      "end": 282.1,
+      "text": " because is happy is false."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 282.1,
+      "end": 286.1,
+      "text": " And if we set this to true, it's going to change to you are happy."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 286.1,
+      "end": 291.1,
+      "text": " So the if statement just takes into account whether a statement is true or false."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 291.1,
+      "end": 294.6,
+      "text": " And depending on that, it's going to give the outcome of the values."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 294.6,
+      "end": 299.6,
+      "text": " And the if else statement is going to probably be your most used logic."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 299.6,
+      "end": 301.6,
+      "text": " Next, let's move on to the for loop."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 301.6,
+      "end": 307.6,
+      "text": " So for i in range of 3, which means it's going to loop over 3 values,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 307.6,
+      "end": 313.6,
+      "text": " we want to print hello, and we can add a comma here, and the value of i."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 313.6,
+      "end": 315.6,
+      "text": " So if we print this, you're going to notice,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 315.6,
+      "end": 318.1,
+      "text": " it's going to say hello 0, hello 1, hello 2,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 318.1,
+      "end": 322.1,
+      "text": " because in programming, the index always starts at 0."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 322.1,
+      "end": 324.1,
+      "text": " So if you actually want that to start at 1,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 324.1,
+      "end": 327.1,
+      "text": " you're going to have to manually add 1 to i."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 327.1,
+      "end": 329.6,
+      "text": " So now you get hello 1, hello 2, hello 3."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 329.6,
+      "end": 332.1,
+      "text": " And also, just so you know what range is,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 332.1,
+      "end": 338.1,
+      "text": " we can go down here, and we can go ahead and type in print range of 3."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 338.1,
+      "end": 341.1,
+      "text": " So you're going to notice it's going to create a range object,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 341.1,
+      "end": 344.1,
+      "text": " which is going to have the values from 0 to 3."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 344.1,
+      "end": 346.1,
+      "text": " So this can iterate three times over that."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 346.1,
+      "end": 349.1,
+      "text": " But you should also know that this works for lists."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 349.1,
+      "end": 351.1,
+      "text": " So we can create a name list,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 351.1,
+      "end": 356.1,
+      "text": " and we can type in for name in name list, we can print the name."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 356.1,
+      "end": 358.1,
+      "text": " Next, we have a while loop."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 358.1,
+      "end": 360.6,
+      "text": " So we're just going to type in i equals zero."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 360.6,
+      "end": 363.1,
+      "text": " And while i is less than five,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 363.1,
+      "end": 368.6,
+      "text": " we're going to increment the value of i by one each time it goes in this loop."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 368.6,
+      "end": 371.1,
+      "text": " And finally, we want to print the value of i."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 371.1,
+      "end": 374.6,
+      "text": " So what you should get are five values printed out just like this,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 374.6,
+      "end": 377.6,
+      "text": " because as soon as this statement becomes false,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 377.6,
+      "end": 381.6,
+      "text": " it's going to exit out of this loop and just terminate the program."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 381.6,
+      "end": 385.1,
+      "text": " But a reason to use this is because you can create an infinite loop,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 385.1,
+      "end": 387.6,
+      "text": " such as while true, and that's never going to be false."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 387.6,
+      "end": 390.1,
+      "text": " And inside here, we're going to type in user inputs."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 390.1,
+      "end": 395.1,
+      "text": " And that's going to equal an input that says enter something."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 395.1,
+      "end": 399.6,
+      "text": " And if the user input is equal to the string of zero,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 399.6,
+      "end": 402.1,
+      "text": " then we're going to print we are done here."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 402.1,
+      "end": 404.6,
+      "text": " And we are also going to break."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 405.6,
+      "end": 408.6,
+      "text": " And what break does is just cancel the loop,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 408.6,
+      "end": 410.6,
+      "text": " which means if we type in zero,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 410.6,
+      "end": 412.6,
+      "text": " this loop is no longer going to be valid,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 412.6,
+      "end": 414.6,
+      "text": " and it's going to exit out of the program."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 414.6,
+      "end": 416.6,
+      "text": " Otherwise, it's going to loop forever."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 416.6,
+      "end": 418.6,
+      "text": " And if we actually play the program,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 418.6,
+      "end": 420.6,
+      "text": " you're going to notice that finally, we can add some inputs."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 420.6,
+      "end": 424.6,
+      "text": " So we can type in 10, we can do two, we can type in whatever that is."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 424.6,
+      "end": 428.6,
+      "text": " But as soon as we type in zero, it's going to exit the loop"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 428.6,
+      "end": 431.6,
+      "text": " because it will reach this break statement."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 431.6,
+      "end": 434.6,
+      "text": " And the program will finish moving on to functions."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 434.6,
+      "end": 438.6,
+      "text": " To create a function, all you have to do is use the def keyword"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 438.6,
+      "end": 440.6,
+      "text": " and just name the function however you like."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 440.6,
+      "end": 443.6,
+      "text": " Of course, I'm going to use the underscore naming convention."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 443.6,
+      "end": 447.6,
+      "text": " And this function is only going to be used to say hello to the user."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 447.6,
+      "end": 449.6,
+      "text": " So here we can go ahead and type in print."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 449.6,
+      "end": 452.6,
+      "text": " Hey there, and we're going to insert the name."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 452.6,
+      "end": 454.6,
+      "text": " So you might be wondering what are functions"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 454.6,
+      "end": 455.6,
+      "text": " and what do we use functions for?"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 455.6,
+      "end": 458.6,
+      "text": " Well, functions are just used to reuse your code"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 458.6,
+      "end": 460.6,
+      "text": " in many different instances,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 460.6,
+      "end": 462.6,
+      "text": " because the main point of programming"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 462.6,
+      "end": 465.6,
+      "text": " is to reuse your code as much as possible."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 465.6,
+      "end": 469.6,
+      "text": " You want to maximize how often you can reuse the same line of code"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 469.6,
+      "end": 471.6,
+      "text": " without having to rewrite it."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 471.6,
+      "end": 474.6,
+      "text": " So for example, now we created a function that says hello,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 474.6,
+      "end": 477.6,
+      "text": " we can type in Mario, and we can also use it again,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 477.6,
+      "end": 479.6,
+      "text": " and we can type in Luigi."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 479.6,
+      "end": 481.6,
+      "text": " And when we run the program, it will say,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 481.6,
+      "end": 483.6,
+      "text": " hey there Mario, and hey there Luigi."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 483.6,
+      "end": 485.6,
+      "text": " Instead of writing this statement twice,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 485.6,
+      "end": 489.6,
+      "text": " we were able to just use one function to do it multiple times."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 489.6,
+      "end": 491.6,
+      "text": " And one thing we should cover also on functions"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 491.6,
+      "end": 494.6,
+      "text": " is pretend you have a lot of functions you need to create"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 494.6,
+      "end": 500.6,
+      "text": " such as getInternet and runGame, something such as that."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 500.6,
+      "end": 502.6,
+      "text": " And you don't really have the logic for it yet,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 502.6,
+      "end": 505.6,
+      "text": " so you're going to notice that these are empty."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 505.6,
+      "end": 508.6,
+      "text": " If you run the program, you're going to get an error."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 508.6,
+      "end": 512.6,
+      "text": " But Python has created this keyword that is called pass,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 512.6,
+      "end": 515.6,
+      "text": " which essentially just says there's nothing in here,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 515.6,
+      "end": 518.6,
+      "text": " we accept that, and your program is still going to be able to run"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 518.6,
+      "end": 521.6,
+      "text": " regardless of having no content inside the function."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 521.6,
+      "end": 523.6,
+      "text": " Now when we tap on run, you're going to notice"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 523.6,
+      "end": 525.6,
+      "text": " there are going to be no errors"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 525.6,
+      "end": 527.6,
+      "text": " because the program is going to understand"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 527.6,
+      "end": 529.6,
+      "text": " that we provided the keyword pass,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 529.6,
+      "end": 532.6,
+      "text": " which just tells it that there's nothing there and it accepts it."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 532.6,
+      "end": 535.6,
+      "text": " But this is very good for creating the blueprints later"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 535.6,
+      "end": 537.6,
+      "text": " in case you need to write everything your program should do"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 537.6,
+      "end": 539.6,
+      "text": " but don't really know how to do that yet,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 539.6,
+      "end": 542.6,
+      "text": " just insert the word pass and it will save you a lot of trouble."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 542.6,
+      "end": 544.6,
+      "text": " And finally, we're going to go over"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 544.6,
+      "end": 547.6,
+      "text": " how we can use the try and accept block."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 547.6,
+      "end": 550.6,
+      "text": " So for here, we're going to create an input,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 550.6,
+      "end": 554.6,
+      "text": " and it's going to say, please provide a number."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 554.6,
+      "end": 557.6,
+      "text": " So now we're going to go ahead and type in try,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 557.6,
+      "end": 559.6,
+      "text": " and we're going to try to print the value"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 559.6,
+      "end": 563.6,
+      "text": " plus the integer of the number that we get from the user."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 563.6,
+      "end": 565.6,
+      "text": " And if that doesn't work,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 565.6,
+      "end": 570.6,
+      "text": " we're going to print that that is not a valid number."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 570.6,
+      "end": 574.6,
+      "text": " So the way it works is it tries to execute the code that's inside here."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 574.6,
+      "end": 577.6,
+      "text": " And if anything goes wrong, if an exception occurs,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 577.6,
+      "end": 580.6,
+      "text": " it's going to go to the accept block,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 580.6,
+      "end": 582.6,
+      "text": " and it's going to execute whatever's inside there."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 582.6,
+      "end": 586.6,
+      "text": " Of course, if you write something that throws an exception inside here,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 586.6,
+      "end": 588.6,
+      "text": " you need to try with another try and accept block."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 588.6,
+      "end": 590.6,
+      "text": " But if we go ahead and run the program now,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 590.6,
+      "end": 592.6,
+      "text": " we can write something like 10,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 592.6,
+      "end": 594.6,
+      "text": " and it's going to add 10 to the value."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 594.6,
+      "end": 597.6,
+      "text": " But of course, what if we write something such as Mario,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 597.6,
+      "end": 601.6,
+      "text": " try adding Mario to 10, and the program is not going to be happy"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 601.6,
+      "end": 605.6,
+      "text": " because you cannot convert Mario to an integer and then add it to 10."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 605.6,
+      "end": 607.6,
+      "text": " So it's going to say, you shouldn't do that."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 607.6,
+      "end": 610.6,
+      "text": " But don't worry, because we have the exception covered."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 610.6,
+      "end": 613.6,
+      "text": " And our program will say that is not a valid number"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 613.6,
+      "end": 615.6,
+      "text": " and not throw an exception."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 615.6,
+      "end": 618.6,
+      "text": " Anyway, I really hope that helped you to get started with Python."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 618.6,
+      "end": 620.6,
+      "text": " Of course, there's a lot more to cover."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 620.6,
+      "end": 624.6,
+      "text": " This was just meant as a very quick guide for helping you to get started."
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 624.6,
+      "end": 627.6,
+      "text": " And with that being said, have a wonderful day,"
+    },
+    {
+      "number": "3",
+      "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) [fWjsdhR3z3c].mp3",
+      "start": 627.6,
+      "end": 629.6,
+      "text": " and I'll see you guys in the next video."
+    }
+  ],
+  "text": " What is up guys, in this video I'm going to be showing you how you can get started with Python in less than 10 minutes. And I'm going to be using Python 3.8 for this along with PyCharm as my code editor. You can just search these on Google and they will pop up immediately. They are free and open source. So definitely do check those out. Otherwise, let's get started immediately with the first thing you should know in Python. And that is how to assign values to variables. So to create a variable, all you have to do is decide on a name such as item. And then you can just assign it a value. This is a string and a string is just any form of text for the program to read. And you also need to keep in mind that Python is a case-sensitive language, which means item with a small i and item with a big I are going to mean absolutely different things. And also a naming convention in Python is to add an underscore every time you have more than one word. So if we say item name, you want to add this underscore over here. And we can just say orange. So now we have a few strings assigned to three different variables. Let's go ahead and print first the difference between item and item just to show you that there is a difference. So we'll go ahead and click on run. And you'll notice it will say banana and apple. Now let's go ahead and print another string which this time is going to be hello. And we're going to add a plus and the item name. So as you can see, we can actually combine text. And when we print that, it's going to say hello orange. Next we have data types. So the first one is the integer which is just any number. And you're going to notice it being written in blue. Then we have strings which as I showed you earlier is just any text inside quotation marks. Then we have booleans which is just a simple true or false. So as you can see, we can just type in false here or true here. And that's all that it is. It just says true or false. And the final one you should know for getting started is list which all you have to do is create a pair of angle brackets and insert the values you want inside here. And it can be a mixture between numbers, booleans and so on. But for this example, we'll just keep it simple and write a few strings. Then if we go ahead and print these, you're going to notice that we will get 2021 text false and the list. But let's move on to an example that we want to print these values combined. So let's say name is Mario, the string number is going to equal 22. So you're going to notice 2021 is a blue number and this one is green because this is considered text while this is considered an integer. So what we need to do is actually convert them into the correct types before combining them. So to do that, we can just go ahead and type in print name plus the string value of integer. So it's going to convert the integer to a string so that we can combine these two texts together. If we remove that and only write integer, you're going to notice we are going to get an exception that says we cannot do that. And the same thing goes for the string number. Pretend we want to add the value of 10 to the string number. The editor will be nice enough to tell you you shouldn't do that. And we should just put some parentheses there and type in int ahead of that so we can convert it to an integer and add it easily. Next, let's move on to math. So we will create two variables. One will be 10 and one will be 5. And to do math in Python, it's very self-explanatory. As you can see, to do addition, you just need to add a plus symbol. For the difference, you just add a minus symbol. To multiply, you add an asterisk. To divide, you add a slash. And if you want the exponential power, just add two asterisks. And you'll notice that if we print all of these, you're going to get a very quick calculator. So of course, 10 plus 5 is 15. a minus b is going to be 5. And so on. You'll get the values that correspond to those operators. Okay, next, let's go ahead and create a logic statement. So we're going to use these two values. So is happy is false, age is 28. Let's pretend we want something to happen if the age is more than 21. We'll say print, you are old. And if they are not old, we can also type in, elif, the age is equal to 18. We will tell them, you are getting old. And if it's neither of those, we can go ahead and say, you are still young. And the same thing goes with the is happy statement. So if we type in, if the person is happy, we can write, you are happy. Else, they are probably not happy. So we will just write, you are not happy. And when we play it, it's going to say they are not happy, because is happy is false. And if we set this to true, it's going to change to you are happy. So the if statement just takes into account whether a statement is true or false. And depending on that, it's going to give the outcome of the values. And the if else statement is going to probably be your most used logic. Next, let's move on to the for loop. So for i in range of 3, which means it's going to loop over 3 values, we want to print hello, and we can add a comma here, and the value of i. So if we print this, you're going to notice, it's going to say hello 0, hello 1, hello 2, because in programming, the index always starts at 0. So if you actually want that to start at 1, you're going to have to manually add 1 to i. So now you get hello 1, hello 2, hello 3. And also, just so you know what range is, we can go down here, and we can go ahead and type in print range of 3. So you're going to notice it's going to create a range object, which is going to have the values from 0 to 3. So this can iterate three times over that. But you should also know that this works for lists. So we can create a name list, and we can type in for name in name list, we can print the name. Next, we have a while loop. So we're just going to type in i equals zero. And while i is less than five, we're going to increment the value of i by one each time it goes in this loop. And finally, we want to print the value of i. So what you should get are five values printed out just like this, because as soon as this statement becomes false, it's going to exit out of this loop and just terminate the program. But a reason to use this is because you can create an infinite loop, such as while true, and that's never going to be false. And inside here, we're going to type in user inputs. And that's going to equal an input that says enter something. And if the user input is equal to the string of zero, then we're going to print we are done here. And we are also going to break. And what break does is just cancel the loop, which means if we type in zero, this loop is no longer going to be valid, and it's going to exit out of the program. Otherwise, it's going to loop forever. And if we actually play the program, you're going to notice that finally, we can add some inputs. So we can type in 10, we can do two, we can type in whatever that is. But as soon as we type in zero, it's going to exit the loop because it will reach this break statement. And the program will finish moving on to functions. To create a function, all you have to do is use the def keyword and just name the function however you like. Of course, I'm going to use the underscore naming convention. And this function is only going to be used to say hello to the user. So here we can go ahead and type in print. Hey there, and we're going to insert the name. So you might be wondering what are functions and what do we use functions for? Well, functions are just used to reuse your code in many different instances, because the main point of programming is to reuse your code as much as possible. You want to maximize how often you can reuse the same line of code without having to rewrite it. So for example, now we created a function that says hello, we can type in Mario, and we can also use it again, and we can type in Luigi. And when we run the program, it will say, hey there Mario, and hey there Luigi. Instead of writing this statement twice, we were able to just use one function to do it multiple times. And one thing we should cover also on functions is pretend you have a lot of functions you need to create such as getInternet and runGame, something such as that. And you don't really have the logic for it yet, so you're going to notice that these are empty. If you run the program, you're going to get an error. But Python has created this keyword that is called pass, which essentially just says there's nothing in here, we accept that, and your program is still going to be able to run regardless of having no content inside the function. Now when we tap on run, you're going to notice there are going to be no errors because the program is going to understand that we provided the keyword pass, which just tells it that there's nothing there and it accepts it. But this is very good for creating the blueprints later in case you need to write everything your program should do but don't really know how to do that yet, just insert the word pass and it will save you a lot of trouble. And finally, we're going to go over how we can use the try and accept block. So for here, we're going to create an input, and it's going to say, please provide a number. So now we're going to go ahead and type in try, and we're going to try to print the value plus the integer of the number that we get from the user. And if that doesn't work, we're going to print that that is not a valid number. So the way it works is it tries to execute the code that's inside here. And if anything goes wrong, if an exception occurs, it's going to go to the accept block, and it's going to execute whatever's inside there. Of course, if you write something that throws an exception inside here, you need to try with another try and accept block. But if we go ahead and run the program now, we can write something like 10, and it's going to add 10 to the value. But of course, what if we write something such as Mario, try adding Mario to 10, and the program is not going to be happy because you cannot convert Mario to an integer and then add it to 10. So it's going to say, you shouldn't do that. But don't worry, because we have the exception covered. And our program will say that is not a valid number and not throw an exception. Anyway, I really hope that helped you to get started with Python. Of course, there's a lot more to cover. This was just meant as a very quick guide for helping you to get started. And with that being said, have a wonderful day, and I'll see you guys in the next video."
+}

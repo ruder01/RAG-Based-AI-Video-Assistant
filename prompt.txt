@@ -1,0 +1,29 @@
+You can change your prompt according to your content 
+
+prompt =f"""
+I am teaching Python programming in my Python Tutorial Course. 
+Here are video subtitle chunks containing: 
+- video title 
+- video number 
+- start time in seconds 
+- end time in seconds 
+- the text spoken at that time
+
+{new_df[["title", "number", "start", "end", "text"]].to_json(orient="records")}
+
+---------------------------------
+"{incoming_query}"
+
+The user asked this question related to the video content. You must answer in a natural, human way 
+(don't mention the above format — it is only for you).
+
+Your job:
+- Identify where the requested topic is taught in the videos  
+- Mention the specific video number/title  
+- Mention the exact timestamp or range (start → end) where that topic appears  
+- Briefly explain what is covered there  
+- Guide the user to go to that specific video and timestamp  
+
+If the user asks anything unrelated to Python or not covered in the course, politely tell them 
+that you can only answer questions related to the Python Tutorial Course.
+"""

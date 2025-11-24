@@ -1,0 +1,10 @@
+https://www.youtube.com/watch?v=fWjsdhR3z3c  # Learn Python in Less than 10 Minutes for Beginners (Fast & Easy) :contentReference[oaicite:0]{index=0}
+https://www.youtube.com/live/FqP-aGq-zKk     # Learn Python In 10 Minutes !! :contentReference[oaicite:1]{index=1}
+https://www.youtube.com/watch?v=tpDtFTIkojU   # Python Quick Start: Variables, Operators, Comments (Reddit link) :contentReference[oaicite:2]{index=2}
+https://www.youtube.com/watch?v=hEgO047GxaQ   # Python Tutorial for Beginners Full Playlist (Telusko) :contentReference[oaicite:3]{index=3}
+https://www.youtube.com/watch?v=OFrLs22MDAw   # Beginner Python Tutorial Series (75 mins) :contentReference[oaicite:4]{index=4}
+https://www.youtube.com/watch?v=WVbj_4X8JyQ   # Python functions & modules quick start tutorial :contentReference[oaicite:5]{index=5}
+https://www.youtube.com/watch?v=85jnkXL58IA   # Python list, tuple tutorial quick start :contentReference[oaicite:6]{index=6}
+https://www.youtube.com/watch?v=UX6eOSY8BzY   # Python set, dictionary beginner start fast :contentReference[oaicite:7]{index=7}
+https://www.youtube.com/watch?v=T5ceydL7d1k    # Variables in Python (Lecture 2) :contentReference[oaicite:8]{index=8}
+https://www.youtube.com/watch?v=b093aqAZiPU   # Python for Beginners – explanation of functions etc. :contentReference[oaicite:9]{index=9}

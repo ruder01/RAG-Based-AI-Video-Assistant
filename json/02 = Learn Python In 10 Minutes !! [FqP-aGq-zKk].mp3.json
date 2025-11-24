@@ -1,0 +1,1188 @@
+{
+  "chunks": [
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 0.0,
+      "end": 5.76,
+      "text": " Python is a high-level interpreted programming language that executes the code line by line."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 5.76,
+      "end": 9.92,
+      "text": " It was developed by Guido van Rossum in 1991."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 9.92,
+      "end": 13.52,
+      "text": " A Python file ends with a .py extension."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 13.52,
+      "end": 16.68,
+      "text": " This is a simple Python program that prints Hello World."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 16.68,
+      "end": 20.56,
+      "text": " In this program, we are using the built-in print function which prints the output in"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 20.56,
+      "end": 24.32,
+      "text": " the terminal and the message we want to display in double quotes."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 24.32,
+      "end": 27.76,
+      "text": " We can either use double or single quotes, it does not matter."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 27.76,
+      "end": 32.64,
+      "text": " We can write comments that the Python interpreter ignores using the hash symbol."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 32.64,
+      "end": 36.72,
+      "text": " Like here, this line will be ignored and the program will behave the same."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 36.72,
+      "end": 38.88,
+      "text": " Hash is used for writing a single-line comment."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 38.88,
+      "end": 43.040000000000006,
+      "text": " For multi-line comments, you can use triple quotes at the start and end of the comments"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 43.040000000000006,
+      "end": 44.040000000000006,
+      "text": " like this."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 44.040000000000006,
+      "end": 48.44,
+      "text": " We use variables to store values that we can use later in our program."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 48.44,
+      "end": 50.08,
+      "text": " Variables are like labels to values."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 50.08,
+      "end": 53.84,
+      "text": " We can define variables directly by just typing the variable name."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 53.84,
+      "end": 58.32000000000001,
+      "text": " And then if you want, you can print the value of the variable name using the print function."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 58.32000000000001,
+      "end": 62.84,
+      "text": " Unlike in other programming languages like C, we don't have to pre-define data type for"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 62.84,
+      "end": 64.72,
+      "text": " the variable in Python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 64.72,
+      "end": 69.42,
+      "text": " After we assign the value to the variable, the data type according to the value is automatically"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 69.42,
+      "end": 71.24000000000001,
+      "text": " assigned to that variable."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 71.24000000000001,
+      "end": 76.08000000000001,
+      "text": " Like here, the data type of this variable is string because we gave a string value to"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 76.08000000000001,
+      "end": 77.08000000000001,
+      "text": " this variable."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 77.08000000000001,
+      "end": 81.76,
+      "text": " To check the data type of any variable, you can use this built-in type function and in"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 81.76,
+      "end": 84.0,
+      "text": " parentheses, variable name."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 84.0,
+      "end": 86.06,
+      "text": " These are some basic data types in Python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 86.06,
+      "end": 88.74000000000001,
+      "text": " As we saw, string stores a sequence of characters."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 88.74000000000001,
+      "end": 92.24000000000001,
+      "text": " You can define string using single or double quotes."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 92.24000000000001,
+      "end": 96.56,
+      "text": " Integers are whole numbers like 1, 2, 200."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 96.56,
+      "end": 100.08000000000001,
+      "text": " Float is a data type used to store numbers with decimal points."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 100.08000000000001,
+      "end": 103.48,
+      "text": " A list holds multiple data items of any type."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 103.48,
+      "end": 108.52000000000001,
+      "text": " You can define a list using square brackets and data items separated by a comma."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 108.52,
+      "end": 113.39999999999999,
+      "text": " Tuple is like a list that holds multiple data types but is defined using parentheses."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 113.39999999999999,
+      "end": 117.64,
+      "text": " To access any item from the list, you can enter the variable name and then the position"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 117.64,
+      "end": 118.84,
+      "text": " of that item."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 118.84,
+      "end": 123.8,
+      "text": " Remember, the counting starts from 0, so the index of the first item is 0."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 123.8,
+      "end": 126.96,
+      "text": " In the same way, you can access any item from the tuple."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 126.96,
+      "end": 130.44,
+      "text": " A quick question, do you know the difference between tuple and a list?"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 130.44,
+      "end": 132.51999999999998,
+      "text": " If yes, let me know in the comments."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 132.51999999999998,
+      "end": 135.2,
+      "text": " If don't, wait for the end and I will tell you."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 135.2,
+      "end": 137.68,
+      "text": " A dictionary is used to store key value data."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 137.84,
+      "end": 139.6,
+      "text": " You can define it using curly brackets."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 139.6,
+      "end": 142.32,
+      "text": " For example, this is a dictionary for a movie."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 142.32,
+      "end": 146.26000000000002,
+      "text": " Here these are keys and then after a colon, value for those keys."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 146.26000000000002,
+      "end": 149.12,
+      "text": " These key value pairs are separated by a comma."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 149.12,
+      "end": 153.88,
+      "text": " We can access any value by entering the variable name and then in square brackets the key of"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 153.88,
+      "end": 154.88,
+      "text": " that value."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 154.88,
+      "end": 160.4,
+      "text": " With dictionaries, you can easily create real-world objects more accurately in Python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 160.4,
+      "end": 164.72,
+      "text": " Booleans are either true or false and often used in control structures such as if statements"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 164.72,
+      "end": 166.38,
+      "text": " and while loops."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 166.38,
+      "end": 169.51999999999998,
+      "text": " Like the print function, we can use other built-in functions."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 169.51999999999998,
+      "end": 173.01999999999998,
+      "text": " Like to get input from the user, we can use the input function."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 173.01999999999998,
+      "end": 177.6,
+      "text": " In this example, we are using the input function to get input from the user and then print"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 177.6,
+      "end": 180.9,
+      "text": " function to display the information on the screen."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 180.9,
+      "end": 185.14,
+      "text": " In Python, we use if statements to execute code conditionally."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 185.14,
+      "end": 189.51999999999998,
+      "text": " For example, if a specific condition is true, we run a block of code and if the condition"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 189.51999999999998,
+      "end": 191.84,
+      "text": " is false, we run another block of code."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 191.84,
+      "end": 195.98,
+      "text": " To write an if statement, write if then the condition you want to check."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 195.98,
+      "end": 201.85999999999999,
+      "text": " Here we are checking if x is greater than 10, then a colon and then the code to execute."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 201.85999999999999,
+      "end": 205.48,
+      "text": " After that else, then again colon, then the code to execute."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 205.48,
+      "end": 210.29999999999998,
+      "text": " If the condition is true, the code in the if block will be executed and if it is false,"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 210.29999999999998,
+      "end": 213.01999999999998,
+      "text": " the code in the else block will be executed."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 213.01999999999998,
+      "end": 217.89999999999998,
+      "text": " As you can see, because the value of x is greater than 10, the if statement evaluated"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 217.89999999999998,
+      "end": 222.51999999999998,
+      "text": " to true and displayed the text x is greater than 10 on the screen."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 222.52,
+      "end": 226.58,
+      "text": " One more very important thing to remember is that correct indentation is essential in"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 226.58,
+      "end": 227.58,
+      "text": " Python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 227.58,
+      "end": 231.68,
+      "text": " Unlike in other programming languages, where we use curly brackets to indicate a block"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 231.68,
+      "end": 236.56,
+      "text": " of code belonging to a specific conditional statement or function, we don't use curly"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 236.56,
+      "end": 238.26000000000002,
+      "text": " brackets in Python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 238.26000000000002,
+      "end": 241.88,
+      "text": " So indentation is required to separate blocks of code."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 241.88,
+      "end": 246.24,
+      "text": " Like here, because of the proper indentation, Python knows that this code is for the if"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 246.24,
+      "end": 247.24,
+      "text": " statement."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 247.24,
+      "end": 251.08,
+      "text": " If I will remove this indentation, I will get the indentation error."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 251.08,
+      "end": 255.84,
+      "text": " In Python, we use for loops to repeat a specific task for multiple items."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 255.84,
+      "end": 259.92,
+      "text": " To write a for loop, write for and then the variable name that you want to use."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 259.92,
+      "end": 263.92,
+      "text": " If we want to loop through a list, we can use item as a variable name."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 263.92,
+      "end": 268.2,
+      "text": " But it's not like you have to use the name as item, you can name it anything."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 268.2,
+      "end": 272.56,
+      "text": " Like for movie in movies, then what you want to do, like print movie."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 272.56,
+      "end": 275.94,
+      "text": " This will iterate through all items in the list and print them."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 275.94,
+      "end": 279.88,
+      "text": " If you want to print numbers from 1 to 10, you can use for loop combined with the range"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 279.88,
+      "end": 280.92,
+      "text": " function."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 280.96000000000004,
+      "end": 285.96000000000004,
+      "text": " For i in range 1 to 11, this range creates a sequence of integers."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 285.96000000000004,
+      "end": 289.56,
+      "text": " Here 1 is the start value and 11 is the stop value."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 289.56,
+      "end": 292.36,
+      "text": " So this will make a sequence from 1 to 10."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 292.36,
+      "end": 297.0,
+      "text": " The range function will stop at 11, so it won't be added in the sequence."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 297.0,
+      "end": 301.04,
+      "text": " After that, we are using i to iterate through all the items in the sequence and we will"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 301.04,
+      "end": 305.68,
+      "text": " print them and numbers from 1 to 10 is printed in our terminal."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 305.68,
+      "end": 310.48,
+      "text": " As we saw, the for loop takes a collection of items and executes the given code for every"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 310.54,
+      "end": 312.5,
+      "text": " item in the collection."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 312.5,
+      "end": 317.0,
+      "text": " But what if we want to loop through a code as long as some condition is true?"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 317.0,
+      "end": 319.04,
+      "text": " For that, we can use a while loop."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 319.04,
+      "end": 323.32,
+      "text": " To write a while loop, type while then the condition and then the code."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 323.32,
+      "end": 328.0,
+      "text": " If the condition is true, then the while loop will run until the condition becomes false."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 328.0,
+      "end": 333.28000000000003,
+      "text": " Like here, the condition was true until the value of i was less than or equal to 5."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 333.28000000000003,
+      "end": 337.5,
+      "text": " After it got greater than 5, condition became false and while loop exited."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 337.5,
+      "end": 340.06,
+      "text": " Now let's look at how to use functions in python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 340.06,
+      "end": 345.56,
+      "text": " We use functions to write blocks of code that can be reused multiple times in our program."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 345.56,
+      "end": 349.58,
+      "text": " A function can take one or more arguments and return a value."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 349.58,
+      "end": 354.88,
+      "text": " You can define a function using the def keyword, then the function name, and then in parentheses"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 354.88,
+      "end": 358.42,
+      "text": " if it takes any argument and then the code of that function."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 358.42,
+      "end": 361.98,
+      "text": " For example, this function prints the addition of two values."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 361.98,
+      "end": 364.94,
+      "text": " Here we take two values and name them a and b."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 364.94,
+      "end": 366.64,
+      "text": " Then we print a plus b."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 366.76,
+      "end": 371.53999999999996,
+      "text": " If I run this function by simply writing its name and two numbers in parentheses, the addition"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 371.53999999999996,
+      "end": 374.4,
+      "text": " of those numbers will be printed in the terminal."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 374.4,
+      "end": 377.34,
+      "text": " We can also return the value instead of printing them."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 377.34,
+      "end": 382.12,
+      "text": " Like here, we are returning the value of a plus b using the return keyword."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 382.12,
+      "end": 384.56,
+      "text": " And then we can save that value in a variable."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 384.56,
+      "end": 388.84,
+      "text": " If I will print that variable, I will see the value of the addition."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 388.84,
+      "end": 393.32,
+      "text": " Various people and communities have written python code for many things, such as scientific"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 393.32,
+      "end": 395.62,
+      "text": " calculations or creating games."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 395.62,
+      "end": 401.1,
+      "text": " So if you want to use their code in your code, you can use the import keyword to import their"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 401.1,
+      "end": 403.34000000000003,
+      "text": " code in your program."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 403.34000000000003,
+      "end": 407.66,
+      "text": " For example, here I am importing everything from the math module."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 407.66,
+      "end": 410.56,
+      "text": " Star is a wildcard used to import everything."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 410.56,
+      "end": 413.9,
+      "text": " Now I can use functions and variables from the math file."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 413.9,
+      "end": 418.7,
+      "text": " For example, if I try to print the value of pi by just entering pi, I will get an error"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 418.7,
+      "end": 421.92,
+      "text": " because I do not have any variable named pi."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 421.92,
+      "end": 424.42,
+      "text": " But the math file contains a variable named pi."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 424.42,
+      "end": 429.28000000000003,
+      "text": " So if I import everything from math, I can use this variable defined in math and the"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 429.28000000000003,
+      "end": 431.26,
+      "text": " value of pi is printed."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 431.26,
+      "end": 436.5,
+      "text": " In the same way, we can use various functions or any other block of code from other files."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 436.5,
+      "end": 440.94,
+      "text": " Let's move this add function to a file named add.py."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 440.94,
+      "end": 446.14,
+      "text": " And then we can import it in our other file using from add import star."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 446.14,
+      "end": 449.86,
+      "text": " And then we can use the add function in this file even though we don't have a function"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 449.86,
+      "end": 451.52000000000004,
+      "text": " named add here."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 451.52,
+      "end": 455.0,
+      "text": " Now let's look at how to use classes in python."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 455.0,
+      "end": 458.28,
+      "text": " Classes are used to represent real-world things in our code."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 458.28,
+      "end": 460.59999999999997,
+      "text": " It is like a blueprint of the object."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 460.59999999999997,
+      "end": 465.4,
+      "text": " For example, I can have a class for a car like this using the class keyword."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 465.4,
+      "end": 467.9,
+      "text": " Functions that are part of a class are called methods."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 467.9,
+      "end": 470.84,
+      "text": " So please don't get confused about methods and functions."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 470.84,
+      "end": 472.47999999999996,
+      "text": " They are usually the same."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 472.47999999999996,
+      "end": 473.68,
+      "text": " Here we have two methods."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 473.68,
+      "end": 477.08,
+      "text": " The first one is the init function which takes four arguments."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 477.08,
+      "end": 480.15999999999997,
+      "text": " Self, brand, model, and year."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 480.16,
+      "end": 484.40000000000003,
+      "text": " This is a special type of method that runs automatically when we create something using"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 484.40000000000003,
+      "end": 485.74,
+      "text": " this class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 485.74,
+      "end": 487.92,
+      "text": " As I told you earlier, class is like a blueprint."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 487.92,
+      "end": 493.20000000000005,
+      "text": " When we create something using that blueprint, we call it an instance of that class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 493.20000000000005,
+      "end": 496.32000000000005,
+      "text": " Like here, I have created my car using this class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 496.32000000000005,
+      "end": 501.56,
+      "text": " When python reads this line, it automatically calls this init function from the car class"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 501.56,
+      "end": 504.04,
+      "text": " and creates a car with the given data."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 504.04,
+      "end": 509.08000000000004,
+      "text": " I can access any attribute of this instance by simply writing the instance name and then"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 509.08,
+      "end": 512.0,
+      "text": " dot and then the attribute I want to access."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 512.0,
+      "end": 514.1999999999999,
+      "text": " For example, the year of the car."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 514.1999999999999,
+      "end": 518.16,
+      "text": " In the same way, I can also access the methods defined in that class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 518.16,
+      "end": 523.3,
+      "text": " If I want to create another car, that is, another instance of the car class, I can easily"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 523.3,
+      "end": 527.84,
+      "text": " do it as we did earlier and then access its methods and attributes."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 527.84,
+      "end": 531.0,
+      "text": " You don't need to write classes all the time from scratch."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 531.0,
+      "end": 534.72,
+      "text": " If you want to write a particular version of the class that you have already written,"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 534.72,
+      "end": 536.9399999999999,
+      "text": " you can use inheritance."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 536.94,
+      "end": 540.9000000000001,
+      "text": " Inheritance means using the code of the original class to create a newer one."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 540.9000000000001,
+      "end": 545.74,
+      "text": " The original class is the parent class and the new class is the child class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 545.74,
+      "end": 548.7800000000001,
+      "text": " Let's start by making an electric car class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 548.7800000000001,
+      "end": 553.1,
+      "text": " To inherit the class, we need to write the parent class name in parentheses in the definition"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 553.1,
+      "end": 554.7,
+      "text": " of the child class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 554.7,
+      "end": 559.4200000000001,
+      "text": " In the init method, we call this super function, which will allow us to call the method from"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 559.4200000000001,
+      "end": 561.0600000000001,
+      "text": " the parent class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 561.0600000000001,
+      "end": 566.0,
+      "text": " So we call the init method of the parent class which gives our electric car all the attributes"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 566.08,
+      "end": 568.2,
+      "text": " defined in the car class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 568.2,
+      "end": 573.4,
+      "text": " Now if we want, we can add extra attributes for this class, like battery size."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 573.4,
+      "end": 574.68,
+      "text": " We can do that easily."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 574.68,
+      "end": 578.76,
+      "text": " And in the same way, we can also create different methods for this class."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 578.76,
+      "end": 583.28,
+      "text": " And now we can create an instance of this class that will have all the methods and attributes"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 583.28,
+      "end": 585.96,
+      "text": " of the parent and child classes."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 585.96,
+      "end": 587.36,
+      "text": " That's it for this video."
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 587.36,
+      "end": 593.72,
+      "text": " The difference between tuple and list is that tuple is immutable and list is mutable, which"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 593.72,
+      "end": 598.08,
+      "text": " means we can change the value of the list after we declare them, but we cannot do the"
+    },
+    {
+      "number": "2",
+      "title": "Learn Python In 10 Minutes !! [FqP-aGq-zKk].mp3",
+      "start": 598.08,
+      "end": 599.28,
+      "text": " same in the tuple."
+    }
+  ],
+  "text": " Python is a high-level interpreted programming language that executes the code line by line. It was developed by Guido van Rossum in 1991. A Python file ends with a .py extension. This is a simple Python program that prints Hello World. In this program, we are using the built-in print function which prints the output in the terminal and the message we want to display in double quotes. We can either use double or single quotes, it does not matter. We can write comments that the Python interpreter ignores using the hash symbol. Like here, this line will be ignored and the program will behave the same. Hash is used for writing a single-line comment. For multi-line comments, you can use triple quotes at the start and end of the comments like this. We use variables to store values that we can use later in our program. Variables are like labels to values. We can define variables directly by just typing the variable name. And then if you want, you can print the value of the variable name using the print function. Unlike in other programming languages like C, we don't have to pre-define data type for the variable in Python. After we assign the value to the variable, the data type according to the value is automatically assigned to that variable. Like here, the data type of this variable is string because we gave a string value to this variable. To check the data type of any variable, you can use this built-in type function and in parentheses, variable name. These are some basic data types in Python. As we saw, string stores a sequence of characters. You can define string using single or double quotes. Integers are whole numbers like 1, 2, 200. Float is a data type used to store numbers with decimal points. A list holds multiple data items of any type. You can define a list using square brackets and data items separated by a comma. Tuple is like a list that holds multiple data types but is defined using parentheses. To access any item from the list, you can enter the variable name and then the position of that item. Remember, the counting starts from 0, so the index of the first item is 0. In the same way, you can access any item from the tuple. A quick question, do you know the difference between tuple and a list? If yes, let me know in the comments. If don't, wait for the end and I will tell you. A dictionary is used to store key value data. You can define it using curly brackets. For example, this is a dictionary for a movie. Here these are keys and then after a colon, value for those keys. These key value pairs are separated by a comma. We can access any value by entering the variable name and then in square brackets the key of that value. With dictionaries, you can easily create real-world objects more accurately in Python. Booleans are either true or false and often used in control structures such as if statements and while loops. Like the print function, we can use other built-in functions. Like to get input from the user, we can use the input function. In this example, we are using the input function to get input from the user and then print function to display the information on the screen. In Python, we use if statements to execute code conditionally. For example, if a specific condition is true, we run a block of code and if the condition is false, we run another block of code. To write an if statement, write if then the condition you want to check. Here we are checking if x is greater than 10, then a colon and then the code to execute. After that else, then again colon, then the code to execute. If the condition is true, the code in the if block will be executed and if it is false, the code in the else block will be executed. As you can see, because the value of x is greater than 10, the if statement evaluated to true and displayed the text x is greater than 10 on the screen. One more very important thing to remember is that correct indentation is essential in Python. Unlike in other programming languages, where we use curly brackets to indicate a block of code belonging to a specific conditional statement or function, we don't use curly brackets in Python. So indentation is required to separate blocks of code. Like here, because of the proper indentation, Python knows that this code is for the if statement. If I will remove this indentation, I will get the indentation error. In Python, we use for loops to repeat a specific task for multiple items. To write a for loop, write for and then the variable name that you want to use. If we want to loop through a list, we can use item as a variable name. But it's not like you have to use the name as item, you can name it anything. Like for movie in movies, then what you want to do, like print movie. This will iterate through all items in the list and print them. If you want to print numbers from 1 to 10, you can use for loop combined with the range function. For i in range 1 to 11, this range creates a sequence of integers. Here 1 is the start value and 11 is the stop value. So this will make a sequence from 1 to 10. The range function will stop at 11, so it won't be added in the sequence. After that, we are using i to iterate through all the items in the sequence and we will print them and numbers from 1 to 10 is printed in our terminal. As we saw, the for loop takes a collection of items and executes the given code for every item in the collection. But what if we want to loop through a code as long as some condition is true? For that, we can use a while loop. To write a while loop, type while then the condition and then the code. If the condition is true, then the while loop will run until the condition becomes false. Like here, the condition was true until the value of i was less than or equal to 5. After it got greater than 5, condition became false and while loop exited. Now let's look at how to use functions in python. We use functions to write blocks of code that can be reused multiple times in our program. A function can take one or more arguments and return a value. You can define a function using the def keyword, then the function name, and then in parentheses if it takes any argument and then the code of that function. For example, this function prints the addition of two values. Here we take two values and name them a and b. Then we print a plus b. If I run this function by simply writing its name and two numbers in parentheses, the addition of those numbers will be printed in the terminal. We can also return the value instead of printing them. Like here, we are returning the value of a plus b using the return keyword. And then we can save that value in a variable. If I will print that variable, I will see the value of the addition. Various people and communities have written python code for many things, such as scientific calculations or creating games. So if you want to use their code in your code, you can use the import keyword to import their code in your program. For example, here I am importing everything from the math module. Star is a wildcard used to import everything. Now I can use functions and variables from the math file. For example, if I try to print the value of pi by just entering pi, I will get an error because I do not have any variable named pi. But the math file contains a variable named pi. So if I import everything from math, I can use this variable defined in math and the value of pi is printed. In the same way, we can use various functions or any other block of code from other files. Let's move this add function to a file named add.py. And then we can import it in our other file using from add import star. And then we can use the add function in this file even though we don't have a function named add here. Now let's look at how to use classes in python. Classes are used to represent real-world things in our code. It is like a blueprint of the object. For example, I can have a class for a car like this using the class keyword. Functions that are part of a class are called methods. So please don't get confused about methods and functions. They are usually the same. Here we have two methods. The first one is the init function which takes four arguments. Self, brand, model, and year. This is a special type of method that runs automatically when we create something using this class. As I told you earlier, class is like a blueprint. When we create something using that blueprint, we call it an instance of that class. Like here, I have created my car using this class. When python reads this line, it automatically calls this init function from the car class and creates a car with the given data. I can access any attribute of this instance by simply writing the instance name and then dot and then the attribute I want to access. For example, the year of the car. In the same way, I can also access the methods defined in that class. If I want to create another car, that is, another instance of the car class, I can easily do it as we did earlier and then access its methods and attributes. You don't need to write classes all the time from scratch. If you want to write a particular version of the class that you have already written, you can use inheritance. Inheritance means using the code of the original class to create a newer one. The original class is the parent class and the new class is the child class. Let's start by making an electric car class. To inherit the class, we need to write the parent class name in parentheses in the definition of the child class. In the init method, we call this super function, which will allow us to call the method from the parent class. So we call the init method of the parent class which gives our electric car all the attributes defined in the car class. Now if we want, we can add extra attributes for this class, like battery size. We can do that easily. And in the same way, we can also create different methods for this class. And now we can create an instance of this class that will have all the methods and attributes of the parent and child classes. That's it for this video. The difference between tuple and list is that tuple is immutable and list is mutable, which means we can change the value of the list after we declare them, but we cannot do the same in the tuple."
+}
